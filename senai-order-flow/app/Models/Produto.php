@@ -10,13 +10,14 @@ use Illuminate\Database\Eloquent\Relations\BelongsToMany;
 
 class Produto extends Model
 {
-    protected $fillable = [
-        'categoria_id',
-        'sku',
-        'nome',
-        'preco',
-        'estoque'
-    ];
+   protected $fillable = [
+    'categoria_id',
+    'sku',
+    'nome',
+    'preco',
+    'estoque',
+    'imagem',
+];
 
     public function categoria(): BelongsTo
     {
